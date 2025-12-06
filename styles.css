@@ -1,0 +1,8 @@
+#calculator {
+    max-width: 500;
+    width: 100%;
+}
+
+#display {
+    border: 1px solid black;
+}
